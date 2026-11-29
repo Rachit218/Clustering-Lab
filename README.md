@@ -4,6 +4,8 @@
 
 Clustering Lab is an interactive study built on my COL2010 clustering homework at IIT Delhi. It compares implementations of K-means, DBSCAN, average-linkage hierarchical clustering and a BIRCH-style clustering-feature method across controlled experiments. A Streamlit interface lets you explore the resulting clusters, quality metrics, runtime and memory.
 
+![Clustering benchmark results](results/summary.png)
+
 ## Key findings
 
 The table shows mean adjusted Rand index (ARI) across five seeds on synthetic datasets with 300 points. An ARI of 1 indicates exact recovery of the planted groups.
